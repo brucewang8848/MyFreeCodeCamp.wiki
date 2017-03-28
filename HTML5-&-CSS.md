@@ -1,5 +1,3 @@
-# Say Hello to HTML Elements
-
 ## Say Hello to HTML Elements
 HTML元素（Element）也可以称之为HTML标签（HTML tag）：
 * HTML 标签是由尖括号包围的关键词，比如 <html>
@@ -27,6 +25,9 @@ p是英文paragraph段落的缩写，经常被用来创建一个段落。
 * 描述一段代码
 * 使一段代码不生效
 
+## Comment out HTML
+使用注释可以在不删除代码的情况下使一段代码不生效，并且`<!-- text -->`支持跨越多行：
+
     <!--
     <h1>Hello World</h1>
     <h2>我家的猫咪</h2>
@@ -34,4 +35,13 @@ p是英文paragraph段落的缩写，经常被用来创建一个段落。
     -->
 
 ## Fill in the Blank with Placeholder Text
+Web开发者通常用lorem ipsum text来做占位符，占位符就是占着位置的一些文字，没有实际意义。
+
+从公元16世纪开始lorem ipsum text就被当做占位符了，这种传统延续到了互联网时代。
+
+    <h1>西游记</h1>
+    <h2>齐天大圣</h2>
+    <h2>孙悟空</h2>
+    <p>Monkey code 猴哥猴哥，你真了不得，金箍棒在手，问世间谁是英雄。</p>
+
 
