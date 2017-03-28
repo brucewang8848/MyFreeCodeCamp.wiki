@@ -56,3 +56,65 @@ CSS允许我们改变许多风格（style），要改变颜色，可以使用sty
     <p>在大家心目中，猫是慵懒的可爱的化身，它可以睡饱了再起来吃饭，可以逗趣小耗子，可以卖得了萌，使得了坏，这样百变的小怪兽就集结在一只宠物上，怎能不惹人怜爱。</p>
 
 ## Use CSS Selectors to Style Elements
+使用内嵌样式(inline style)可以修饰一个HTML元素，如`<h2 style="color: red">CatPhotoApp</h2>`
+
+我们可以创建一个这样的样式元素：`<style> ... </style>`，它被称之为层叠样式表CSS(Cascading Style Sheets)
+
+在该元素内，我们可以可以为任何HTML元素创建CSS选择器(CSS Selector)。例如，我们希望所有的h2元素都是红色的，我们就可以这样作：`<style>h2 {color: red;}</style>`
+
+
+## Import a Google Font
+这里描述了一种引用外部字体的方法，使用link标签
+
+`<link href="https://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">`
+
+    <link href="https://fonts.gdgdocs.org/css?family=Lobster" rel="stylesheet" type="text/css">
+
+    <style>
+      .red-text {
+        color: red;
+      }
+
+      p {
+        font-size: 16px;
+        font-family: Monospace;
+      }
+  
+      h2 {
+        font-family: Lobster;
+      }
+    </style>
+
+    <h2 class="red-text">CatPhotoApp</h2>
+    <p class="red-text">在大家心目中，猫是慵懒的可爱的化身，它可以睡饱了再起来吃饭，可以逗趣小耗子，可以卖得了萌，使得了坏，这样百变的小怪兽就集结在一只宠物上，怎能不惹人怜爱。</p>
+    <p class="red-text">养动物有的时候，就是介于爱与恨之间，当你钦羡别人萌宠这么可爱的时候，你一定没有想过，狗狗和猫猫会到处拉屎，甚至会屯老鼠，啃鞋子，用爪子爬门，你不理它，它就挠你，你要对它发脾气，它会比你更来劲。所以，狗猫慎入，没有一定的准备，切勿随便去侍养动物。它们一旦认定你了，你就是它们的主人，如果你抛弃它们，它们必定心中重创。</p>
+
+## Specify How Fonts Should Degrade
+浏览器都支持的默认字体有`Monospace `, `Serif `, `Sans-Serif`。
+
+有时我们希望使用`Helvetica `字体，但在`Helvetica `不可用时可以降级为`Sans-Serif`字体，我们可以使用这样的CSS Style：`p { font-family: Helvetica, Sans-Serif; }`。
+
+    <!--
+    <link href="https://fonts.gdgdocs.org/css?family=Lobster" rel="stylesheet" type="text/css">
+    -->
+
+    <style>
+      .red-text {
+        color: red;
+      }
+
+      h2 {
+        font-family: Lobster, Monospace;
+      }
+
+      p {
+        font-size: 16px;
+        font-family: Monospace;
+      }
+    </style>
+
+    <h2 class="red-text">CatPhotoApp</h2>
+
+    <p class="red-text">在大家心目中，猫是慵懒的可爱的化身，它可以睡饱了再起来吃饭，可以逗趣小耗子，可以卖得了萌，使得了坏，这样百变的小怪兽就集结在一只宠物上，怎能不惹人怜爱。</p>
+    <p class="red-text">养动物有的时候，就是介于爱与恨之间，当你钦羡别人萌宠这么可爱的时候，你一定没有想过，狗狗和猫猫会到处拉屎，甚至会屯老鼠，啃鞋子，用爪子爬门，你不理它，它就挠你，你要对它发脾气，它会比你更来劲。所以，狗猫慎入，没有一定的准备，切勿随便去侍养动物。它们一旦认定你了，你就是它们的主人，如果你抛弃它们，它们必定心中重创。</p>
+
