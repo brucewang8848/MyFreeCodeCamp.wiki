@@ -44,4 +44,10 @@ Web开发者通常用lorem ipsum text来做占位符，占位符就是占着位�
     <h2>孙悟空</h2>
     <p>Monkey code 猴哥猴哥，你真了不得，金箍棒在手，问世间谁是英雄。</p>
 
+## Delete HTML Elements
+删除标签非常简单，我们从开始标签起，到结束标签止，删除包括标签在内的全部内容即可。
 
+## Change the Color of Text
+CSS允许我们改变许多风格（style），要改变颜色，可以使用style的color属性。
+
+这里描述的是如何将h2元素的文本颜色设置为蓝色：`<h2 style="color: blue">CatPhotoApp</h2>`
