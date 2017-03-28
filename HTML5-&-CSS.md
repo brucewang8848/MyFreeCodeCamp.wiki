@@ -51,3 +51,8 @@ Web开发者通常用lorem ipsum text来做占位符，占位符就是占着位�
 CSS允许我们改变许多风格（style），要改变颜色，可以使用style的color属性。
 
 这里描述的是如何将h2元素的文本颜色设置为蓝色：`<h2 style="color: blue">CatPhotoApp</h2>`
+
+    <h2 style="color: red">我家的猫咪</h2>
+    <p>在大家心目中，猫是慵懒的可爱的化身，它可以睡饱了再起来吃饭，可以逗趣小耗子，可以卖得了萌，使得了坏，这样百变的小怪兽就集结在一只宠物上，怎能不惹人怜爱。</p>
+
+## Use CSS Selectors to Style Elements
