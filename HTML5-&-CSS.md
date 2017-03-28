@@ -8,3 +8,30 @@ HTML元素（Element）也可以称之为HTML标签（HTML tag）：
 * 开始和结束标签也被称为开放标签和闭合标签
 
 ## Headline with the h2 Element
+可以使用**h1, h2, h3, h4, h5, h6**来定义不同尺寸的标题（Headline），h1最大，h6最小
+
+    <h1>Hello World</h1>
+    <h2>CatPhotoApp</h2>
+
+## Inform with the Paragraph Element
+p是英文paragraph段落的缩写，经常被用来创建一个段落。
+
+例如我可以这样使用：`<p>This is a p tag!</p>`
+
+    <h1>Hello World</h1>
+    <h2>CatPhotoApp</h2>
+    <p>Hello Paragraph</p>
+
+## Uncomment HTML
+在HTML中，可以使用`<!-- text -->`添加一个注释，注释可以用来：
+* 描述一段代码
+* 使一段代码不生效
+
+    <!--
+    <h1>Hello World</h1>
+    <h2>我家的猫咪</h2>
+    <p>Hello Paragraph</p>
+    -->
+
+## Fill in the Blank with Placeholder Text
+
