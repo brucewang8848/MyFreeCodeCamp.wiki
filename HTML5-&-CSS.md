@@ -230,3 +230,61 @@ CSS 允许你使用`margin-top`、`margin-right`、`margin-bottom` 和`margin-le
       margin: 40px 20px 20px 40px;
     }
 
+## Style the HTML Body Element
+每一个 HTML 页面都有一个 body 元素。
+
+## Inherit Styles from the Body Element
+你可以像对其他 HTML 元素一样对你的 body 元素应用样式
+
+    <style>
+      body {
+        background-color: black;
+        color: green;
+        font-family: Monospace
+      }
+    
+    </style>
+    
+    <h1>Hello World</h1>
+
+## Prioritize One Style Over Another
+Classes to individual elements take priority over general styles.
+
+    <style>
+      body {
+        background-color: black;
+        font-family: Monospace;
+        color: green;
+      }
+      .pink-text{color: pink;}
+    </style>
+    <h1 class="pink-text">Hello World!</h1>
+
+This makes for a pink h1 instead of a green one.
+
+#Override Styles in Subsequent CSS
+之前的pink-text覆盖了body元素的CSS声明，这次加入了一个新变化，两个相同的class，后者将会覆盖前者。
+
+## Override Class Declarations by Styling ID Attributes
+我们可以通过ID来覆盖CSS声明
+
+    <style>
+      body {
+        background-color: black;
+        font-family: Monospace;
+        color: green;
+      }
+      .pink-text {
+        color: pink;
+      }
+      .blue-text {
+        color: blue;
+      }
+      #orange-text {
+        color: orange;
+      }
+    </style>
+    <h1 id="orange-text" class="pink-text blue-text">Hello World!</h1>
+
+## Override Class Declarations with Inline Styles
+
