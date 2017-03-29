@@ -153,40 +153,10 @@ CSS padding(内边距)属性
 
 示例：
 
-    <style>
-      .injected-text {
-        margin-bottom: -25px;
-        text-align: center;
-      }
-    
-      .box {
-        border-style: solid;
-        border-color: black;
-        border-width: 5px;
-        text-align: center;
-      }
-    
-      .yellow-box {
-        background-color: yellow;
-        padding: 10px;
-      }
-      
-      .red-box {
-        background-color: red;
-        padding: 20px;
-      }
-    
       .green-box {
         background-color: green;
         padding: 20px;
       }
-    </style>
-    <h5 class="injected-text">margin</h5>
-    
-    <div class="box yellow-box">
-      <h5 class="box red-box">padding</h5>
-      <h5 class="box green-box">padding</h5>
-    </div>
 
 ## Adjust the Margin of an Element
 首先，margin属性允许使用负值，对于负值的使用去看参考资料。
@@ -209,42 +179,54 @@ margin 属性接受任何长度单位，可以是px(像素)、in(英寸)、毫�
 
 示例：
 
-    <style>
-      .injected-text {
-        margin-bottom: -25px;
-        text-align: center;
-      }
-    
-      .box {
-        border-style: solid;
-        border-color: black;
-        border-width: 5px;
-        text-align: center;
-      }
-    
-      .yellow-box {
-        background-color: yellow;
-        padding: 10px;
-      }
-      
-      .red-box {
-        background-color: red;
-        padding: 20px;
-        margin: 20px;
-      }
-    
       .green-box {
         background-color: green;
         padding: 20px;
         margin: 20px;
       }
-    </style>
-    <h5 class="injected-text">margin</h5>
-    
-    <div class="box yellow-box">
-      <h5 class="box red-box">padding</h5>
-      <h5 class="box green-box">padding</h5>
-    </div>
 
 ## Add a Negative Margin to an Element
+
+     .green-box {
+      background-color: green;
+      padding: 20px;
+      margin: -15px;
+      }
+
+## Add Different Padding to Each Side of an Element
+一种简化的写法是：`.green-box{padding: 40px 20px 20px 40px}`，分别表示上、右、下、左。当然也可以像下面这样：
+
+    .green-box {
+      background-color: green;
+      padding-top: 40px;
+      padding-right: 20px;
+      padding-left: 40px;
+      padding-bottom: 20px;
+    }
+
+## Add Different Margins to Each Side of an Element
+CSS 允许你使用`margin-top`、`margin-right`、`margin-bottom` 和`margin-left` 来控制元素上右下左四个方向的`margin`。
+
+    .green-box {
+      background-color: green;
+      margin: 40px 20px 20px 40px
+    }
+
+## Use Clockwise Notation to Specify the Padding of an Element
+我们可以集中起来指定元素的`padding-top`、`padding-right`、`padding-bottom`和`padding-left`属性，例如：
+
+`padding: 10px 20px 10px 20px;`
+
+    .green-box {
+      background-color: green;
+      padding: 40px 20px 20px 40px;
+    }
+
+## Use Clockwise Notation to Specify the Margin of an Element
+与上个练习类似，这次改用margin属性
+
+    .green-box {
+      background-color: green;
+      margin: 40px 20px 20px 40px;
+    }
 
