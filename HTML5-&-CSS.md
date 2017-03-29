@@ -151,7 +151,7 @@ CSS padding(内边距)属性
 * padding-right    设置元素的右内边距。
 * padding-top      设置元素的上内边距。
 
-
+示例：
 
     <style>
       .injected-text {
@@ -189,12 +189,25 @@ CSS padding(内边距)属性
     </div>
 
 ## Adjust the Margin of an Element
-首先，margin属性允许使用负值
+首先，margin属性允许使用负值，对于负值的使用去看参考资料。
+
+CSS margin(外边距)属性
+* margin	 简写属性。在一个声明中设置所有外边距属性。
+* margin-bottom	 设置元素的下外边距。
+* margin-left	 设置元素的左外边距。
+* margin-right	 设置元素的右外边距。
+* margin-top	 设置元素的上外边距。
+
+margin 属性接受任何长度单位，可以是px(像素)、in(英寸)、毫米、百分比或 em。
 
 参考资料：
 * [The Definitive Guide to Using Negative Margins](https://www.smashingmagazine.com/2009/07/the-definitive-guide-to-using-negative-margins/)
 * [CSS布局奇淫巧计之-强大的负边距](http://www.cnblogs.com/2050/archive/2012/08/13/2636467.html#2457812)
 * [负值之美：负margin在页面布局中的应用](http://www.cnblogs.com/jscode/archive/2012/08/28/2660078.html)
+* [CSS 外边距](http://www.w3school.com.cn/css/css_margin.asp)
+* [CSS margin 属性](http://www.w3school.com.cn/cssref/pr_margin.asp)
+
+示例：
 
     <style>
       .injected-text {
