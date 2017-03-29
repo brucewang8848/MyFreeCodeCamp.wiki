@@ -288,3 +288,71 @@ This makes for a pink h1 instead of a green one.
 
 ## Override Class Declarations with Inline Styles
 
+## Use Hex Code for Specific Colors
+在 CSS 中，我们可以使用 6 位十六进制数字来表示颜色，例如，`#000000`是黑色，同时也是可能的数值中最小的。
+
+## Use Hex Code to Color Elements White
+`0`是 hex code（十六进制编码）中最小的一个，它代表颜色的完全缺失。`F`是 hex code（十六进制编码）中最大的一个，它代表最大可能的亮度。
+
+## Use Hex Code to Color Elements Red
+Hex code 遵循 red-green-blue（红-绿-蓝），或者叫rgb格式。hex code中的前两位表示颜色中红色的数量，第三四位代表绿色的数量，第五六位代表蓝色的数量。
+
+所以要得到绝对的纯红色，你只需要在第一和第二位使用`F`（最大可能的数值），且在第三、第四、第五和第六位使用`0`（最小可能数值）。
+
+## Use Hex Code to Color Elements Green
+与红色类似
+
+    <style>
+      body {
+        background-color: #00FF00;
+      }
+    </style>
+
+## Use Hex Code to Color Elements Blue
+与红色类似
+
+    <style>
+      body {
+        background-color: #0000FF;
+      }
+    </style>
+
+## Use Hex Code to Mix Colors
+橙色是纯红，混合一些绿，没有蓝。
+
+    <style>
+      body {
+        background-color: #FFA500;
+      }
+    </style>
+
+## Use Abbreviated Hex Code
+红，hex code 是`#FF0000`，可被缩写成`#F00`。也就是说，一位表示红，一位表示绿，一位表示蓝。
+
+这会把所有可能的颜色数减少至大约 4000 种，但是浏览器会把`#FF0000`和`#F00`解释为完全相同的颜色。
+
+    <style>
+      .red-text {
+        color: #F00;
+      }
+      .fuchsia-text {
+        color: #F0F;
+      }
+      .cyan-text {
+        color: #0FF;
+      }
+      .green-text {
+        color: #0F0;
+      }
+    </style>
+
+## Use RGB values to Color Elements
+在 CSS 中表示颜色的另一个方法是使用`rgb`值。
+
+代表黑色的`RGB`值看起来是下面的样子：`rgb(0, 0, 0)`，代表白色的`RGB`值看起来是下面的样子：`rgb(255, 255, 255)`
+
+使用`rgb`，你通过`0`至`255`之间的一个数字来指定每种颜色的亮度，如：`background-color: rgb(0, 0, 0);`
+
+## Use RGB to Mix Colors
+橙色的 RGB 值：`rgb(255, 165, 0)`。
+
