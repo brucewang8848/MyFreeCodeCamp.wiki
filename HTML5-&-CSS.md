@@ -118,3 +118,120 @@ CSS允许我们改变许多风格（style），要改变颜色，可以使用sty
     <p class="red-text">在大家心目中，猫是慵懒的可爱的化身，它可以睡饱了再起来吃饭，可以逗趣小耗子，可以卖得了萌，使得了坏，这样百变的小怪兽就集结在一只宠物上，怎能不惹人怜爱。</p>
     <p class="red-text">养动物有的时候，就是介于爱与恨之间，当你钦羡别人萌宠这么可爱的时候，你一定没有想过，狗狗和猫猫会到处拉屎，甚至会屯老鼠，啃鞋子，用爪子爬门，你不理它，它就挠你，你要对它发脾气，它会比你更来劲。所以，狗猫慎入，没有一定的准备，切勿随便去侍养动物。它们一旦认定你了，你就是它们的主人，如果你抛弃它们，它们必定心中重创。</p>
 
+## Adjusting the Padding of an Element
+三个影响HTML元素布局的重要属性：`padding(内边距)`、`margin(外边距)`、`border(边框)。`
+
+这里`padding(内边距)`和`margin(外边距)`应该这样来理解，如果把一个HTML元素看成是一个盒子(Box)，那么HTML页面就像是盒子的嵌套与组合，padding对于一个盒子来说，就是这个盒子的边框与盒子里内容的距离(空隙)；margin对于一个盒子来说，就是盒子的边框与外面的盒子（嵌套或组合）之间的距离(空隙)。
+
+注释：**不允许使用负值。**
+
+可能的值：
+* auto	     浏览器计算内边距。
+* length     规定以具体单位计的内边距值，比如像素、厘米等。默认值是 0px。
+* %	     规定基于父元素的宽度的百分比的内边距。
+* inherit    规定应该从父元素继承内边距。
+
+例子1：
+`padding:10px 5px 15px 20px;`
+* 上内边距是 10px
+* 右内边距是 5px
+* 下内边距是 15px
+* 左内边距是 20px
+
+例子2：
+`padding:10px 5px 15px;`
+* 上内边距是 10px
+* 右内边距是 5px
+* 下内边距是 15px
+
+CSS padding(内边距)属性
+* padding          简写属性。作用是在一个声明中设置元素的所内边距属性。
+* padding-bottom   设置元素的下内边距。
+* padding-left	   设置元素的左内边距。
+* padding-right    设置元素的右内边距。
+* padding-top      设置元素的上内边距。
+
+
+
+    <style>
+      .injected-text {
+        margin-bottom: -25px;
+        text-align: center;
+      }
+    
+      .box {
+        border-style: solid;
+        border-color: black;
+        border-width: 5px;
+        text-align: center;
+      }
+    
+      .yellow-box {
+        background-color: yellow;
+        padding: 10px;
+      }
+      
+      .red-box {
+        background-color: red;
+        padding: 20px;
+      }
+    
+      .green-box {
+        background-color: green;
+        padding: 20px;
+      }
+    </style>
+    <h5 class="injected-text">margin</h5>
+    
+    <div class="box yellow-box">
+      <h5 class="box red-box">padding</h5>
+      <h5 class="box green-box">padding</h5>
+    </div>
+
+## Adjust the Margin of an Element
+首先，margin属性允许使用负值
+
+参考资料：
+* [The Definitive Guide to Using Negative Margins](https://www.smashingmagazine.com/2009/07/the-definitive-guide-to-using-negative-margins/)
+* [CSS布局奇淫巧计之-强大的负边距](http://www.cnblogs.com/2050/archive/2012/08/13/2636467.html#2457812)
+* [负值之美：负margin在页面布局中的应用](http://www.cnblogs.com/jscode/archive/2012/08/28/2660078.html)
+
+    <style>
+      .injected-text {
+        margin-bottom: -25px;
+        text-align: center;
+      }
+    
+      .box {
+        border-style: solid;
+        border-color: black;
+        border-width: 5px;
+        text-align: center;
+      }
+    
+      .yellow-box {
+        background-color: yellow;
+        padding: 10px;
+      }
+      
+      .red-box {
+        background-color: red;
+        padding: 20px;
+        margin: 20px;
+      }
+    
+      .green-box {
+        background-color: green;
+        padding: 20px;
+        margin: 20px;
+      }
+    </style>
+    <h5 class="injected-text">margin</h5>
+    
+    <div class="box yellow-box">
+      <h5 class="box red-box">padding</h5>
+      <h5 class="box green-box">padding</h5>
+    </div>
+
+## Add a Negative Margin to an Element
+
