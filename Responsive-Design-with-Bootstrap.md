@@ -129,5 +129,103 @@ Font Awesome 是一个非常方便的图标库。这些图标都是矢量图形�
     </div>
 
 ## Create a Bootstrap Headline
+`<h3 class="text-primary text-center">jQuery Playground</h3>`
+
+## House our page within a Bootstrap Container Fluid Div
+    <div class="container-fluid">
+    <h3 class="text-primary text-center">jQuery Playground</h3>
+    </div>
+
+## Create a Bootstrap Row
+创建一个 `div` 元素，并且带有 `class` 属性 `row` `<div class="row"> </div>`
+
+## Split your Bootstrap Row
+添加两个 div 元素，每个都具有 `col-xs-6` `class` 属性
+
+    <div class="container-fluid">
+      <h3 class="text-primary text-center">jQuery Playground</h3>
+      <div class="row">
+        <div class="col-xs-6"></div>
+        <div class="col-xs-6"></div>
+      </div>
+    </div>
+
+## Create Bootstrap Wells
+Bootstrap 有一个 class 属性叫做 `well`，它的作用是为设定的列创造出一种视觉上的深度感（一种视觉上的效果，动手写代码体会一下）。
+
+在你的每一个class为col-xs-6的 `div` 元素中都嵌入一个带有 `well class` 属性的 `div` 元素。
+
+    <div class="container-fluid">
+      <h3 class="text-primary text-center">jQuery Playground</h3>
+      <div class="row">
+        <div class="col-xs-6">
+          <div class="well">
+    	  
+    	  </div>
+        </div>
+        <div class="col-xs-6">
+          <div class="well">
+    	  
+    	  </div>
+        </div>
+      </div>
+    </div>
+
+## Add Elements within your Bootstrap Wells
+现在我们已经在行内的每一列都嵌套了好几层 `div` 元素了。这已经足够了。现在让我们添加 button 元素。
+
+## Apply the Default Bootstrap Button Style
+Bootstrap 还有一种属于按钮的 `class` 属性叫做 `btn-default` 。
+
+`<button class="btn btn-default"></button>`
+
+## Create a Class to Target with jQuery Selectors
+并不是每一个 class 属性都是用于 CSS 的。 有些时候我们创建一些 class 只是为了更方便地在jQuery中选中这些元素。
+
+为你的每一个 `button` 都添加 `target` class。
+
+## Add ID Attributes to Bootstrap Elements
+回忆一下，我们除了可以给元素增加 class 属性，还可以给你的每个元素增添一个 id 属性。
+
+可以像这样赋予一个元素 id：`<div class="well" id="right-well">`
+
+## Label Bootstrap Wells
+在 left-well 之上，class为 col-xs-6 的 div 元素里面，添加一个文本为 #left-well 的 h4元素。
+
+在 right-well 之上，class为 col-xs-6 的 div 元素里面，添加一个文本为 #right-well 的 h4元素。
+
+## Give Each Element a Unique ID
+我们也可以使用jQuery并通过每个按钮各自唯一的 id 来标识出它们。
+
+## Label Bootstrap Buttons
+正如我们标注了每个 wells， 我们同样想要标注每一个按钮。
+
+## Use Comments to Clarify Code
+当我们开始使用jQuery，我们将修改HTML元素，但是实际上我们并不是直接在 HTML 文本中修改。
+
+记住，你可以在 `<!-- and end a comment with -->` 的地方进行评论注释。
+
+    <!-- Only change code above this line.  -->
+    <div class="container-fluid">
+      <h3 class="text-primary text-center">jQuery Playground</h3>
+      <div class="row">
+        <div class="col-xs-6">
+          <h4>#left-well</h4>
+          <div class="well" id="left-well">
+            <button class="btn btn-default target" id="target1">#target1</button>
+            <button class="btn btn-default target" id="target2">#target2</button>
+            <button class="btn btn-default target" id="target3">#target3</button>
+          </div>
+        </div>
+        <div class="col-xs-6">
+          <h4>#right-well</h4>
+          <div class="well" id="right-well">
+            <button class="btn btn-default target" id="target4">#target4</button>
+            <button class="btn btn-default target" id="target5">#target5</button>
+            <button class="btn btn-default target" id="target6">#target6</button>
+          </div>
+        </div>
+      </div>
+    </div>
 
 
